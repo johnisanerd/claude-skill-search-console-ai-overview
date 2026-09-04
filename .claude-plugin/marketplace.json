@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-search-console-ai-overview",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Turn a Google Search Console export into a tiered AI Overview rewrite queue",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-search-console-ai-overview",
+      "source": "./apify-search-console-ai-overview",
+      "skills": "./",
+      "description": "Build a prioritized page rewrite queue from Google Search Console data joined with AI Overview citations (google search console ai overview)",
+      "keywords": ["apify", "google-search-console", "ai-overview", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
